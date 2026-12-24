@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kyobepki.github.io/virtual-card-notes-846/sitemap.xml
